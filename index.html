@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <title>Mosquito Simulator • Night Shift</title>
+    <meta name="theme-color" content="#ffb643" />
+    <meta
+      name="description"
+      content="One mosquito. Seven sleepless humans. Fly, feed and dodge your way to sunrise in a 3D arcade game."
+    />
+    <link rel="icon" href="assets/icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="home">
+      <div class="art"></div>
+      <header class="top">
+        <div class="player">
+          <div class="portrait"></div>
+          <div class="rank">
+            <b id="rank">Rookie</b>
+            <div class="xp"><i></i></div>
+          </div>
+        </div>
+        <div class="utilities">
+          <button class="coins" data-act="skins" aria-label="Blood points and skins">
+            <span class="drop"></span><b class="cash">0</b></button
+          ><button class="square sound" data-act="sound" aria-label="Toggle sound"></button
+          ><button class="square" data-act="settings" aria-label="Settings" data-icon="Settings"></button
+          ><button
+            class="square full"
+            data-act="full"
+            aria-label="Fullscreen"
+            data-icon="Maximize"
+          ></button>
+        </div>
+      </header>
+      <div class="stack">
+        <div class="logo" aria-label="Mosquito Simulator">
+          <div class="mos" data-echo="Mosquito">Mosquito</div>
+          <div class="sim" data-echo="Simulator">Simulator</div>
+          <i></i>
+        </div>
+        <nav>
+          <button data-act="play" class="big primary">
+            <span data-icon="Play"></span><span id="start">Play</span><span class="speed"></span>
+          </button>
+          <button data-act="modes" class="big">
+            <span data-icon="Gamepad2"></span>Game modes<span data-icon="ChevronRight"></span>
+          </button>
+          <button data-act="missions" class="big">
+            <span data-icon="Crosshair"></span>Missions<span class="counter" id="progress">0 / 30</span>
+          </button>
+        </nav>
+      </div>
+      <footer>
+        <button data-act="skins"><span data-icon="Shirt"></span>Skins</button
+        ><button data-act="awards"><span data-icon="Trophy"></span>Achievements</button
+        ><button data-act="help"><span data-icon="BookOpen"></span>How to play</button>
+      </footer>
+    </main>
+    <div id="scene" hidden></div>
+    <div id="hud" hidden></div>
+    <div id="overlay" hidden>
+      <section id="panel" role="dialog" aria-modal="true" aria-label="Game menu"></section>
+    </div>
+    <div id="toast" hidden></div>
+    <noscript>Please enable JavaScript to play Mosquito Simulator.</noscript>
+    <script src="game.js"></script>
+  </body>
+</html>

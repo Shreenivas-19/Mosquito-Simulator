@@ -1,0 +1,14 @@
+{
+  "name": "mosquito-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --minify --legal-comments=none --outfile=../game.js",
+    "test": "node verify.cjs"
+  },
+  "devDependencies": {
+    "three": "0.180.0",
+    "lucide": "1.98.0",
+    "esbuild": "0.28.2"
+  }
+}
